@@ -31,7 +31,7 @@ DayTandem is a local-first desktop planner with weekly schedules, a current-acti
 
 - **Microsoft Store (Windows 11):** install from the [Microsoft Store](https://apps.microsoft.com/detail/9N7PVTJS2MHK); updates arrive through the Store.
 - **Installer or portable build (Windows x64):** download from the [latest release](https://github.com/Garda-Studio/daytandem-releases/releases/latest). These builds update themselves from this repository after you confirm.
-- **Linux x64:** download `daytandem_<version>_amd64.AppImage` (make it executable with `chmod +x`) or the `.deb` package for Debian and Ubuntu (`sudo apt install ./daytandem_<version>_amd64.deb`) from the [latest release](https://github.com/Garda-Studio/daytandem-releases/releases/latest). To update, download the new version from the same page.
+- **Linux x64:** download `daytandem_<version>_amd64.AppImage` (make it executable with `chmod +x`) or the `.deb` package for Debian and Ubuntu (`sudo apt install ./daytandem_<version>_amd64.deb`) from the [latest release](https://github.com/Garda-Studio/daytandem-releases/releases/latest). Installed copies update themselves from this repository after you confirm.
 
 The Store version keeps its data separately from the installer and portable builds; move data between them with JSON export and import.
 
