@@ -1,5 +1,9 @@
 # DayTandem releases
 
+## DayTandem 0.4.15
+
+The time zone and desktop feature tips now correctly list Windows and Linux. The Linux package description has also been corrected.
+
 ## DayTandem 0.4.14
 
 - Error messages say, in the interface language, what failed and what to do next, with a hint to send a problem report when the cause is unknown. Raw technical error text is no longer shown.
